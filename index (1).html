@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="Football World — ফুটবলের খবর, খেলোয়াড়, ক্লাব ও ফুটবল ক্লিপ।">
+<title>Football World | The Home of Football</title>
+<style>
+:root{--gold:#d6ad45;--bg:#080808;--muted:#b9b9b9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#fff;font-family:Arial,"Noto Sans Bengali",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;background:#080808ed;border-bottom:1px solid #3c3017;z-index:5}
+nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:12px 0}
+.brand{font-size:1.35rem;font-weight:900;letter-spacing:1px;color:var(--gold)}
+.links{display:flex;gap:16px;flex-wrap:wrap;font-size:.92rem}
+.links a:hover{color:var(--gold)}
+.hero{padding:90px 0 78px;text-align:center;background:radial-gradient(ellipse at center,#493714 0,#17120a 38%,#080808 75%)}
+.kicker{color:var(--gold);letter-spacing:4px;font-weight:bold}
+.hero h1{font-size:clamp(2.7rem,8vw,5.8rem);line-height:1.05;margin:16px 0;color:#f5d477;text-shadow:0 4px 24px #8b641b66}
+.hero p{max-width:650px;margin:0 auto 26px;color:#ddd;font-size:1.08rem}
+.btn{display:inline-block;padding:12px 23px;border:1px solid var(--gold);border-radius:5px;color:#111;background:var(--gold);font-weight:bold}
+.btn:hover{background:transparent;color:var(--gold)}
+section{padding:55px 0}
+.section-title{text-align:center;margin:0 0 28px;color:var(--gold);font-size:2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:linear-gradient(145deg,#191919,#101010);border:1px solid #3a301e;border-radius:10px;padding:22px;min-height:155px}
+.card .emoji{font-size:2rem}
+.card h3{margin:8px 0;color:#f1d17b}
+.card p{color:var(--muted);margin:0}
+.video-card{padding:14px}
+.video-card video{display:block;width:100%;border-radius:8px;background:#000;aspect-ratio:16/9}
+.banner{background:#17130b;border-block:1px solid #3d3018;text-align:center;padding:35px 18px}
+.banner h2{color:var(--gold);margin:0 0 8px}
+footer{border-top:1px solid #3a301e;padding:25px 0;text-align:center;color:#aaa;font-size:.9rem}
+@media(max-width:600px){nav{justify-content:center}.links{justify-content:center;gap:11px}.hero{padding:65px 0}.links a{font-size:.85rem}}
+</style>
+</head>
+<body>
+<header>
+<nav class="wrap">
+<a class="brand" href="#home">⚽ FOOTBALL WORLD</a>
+<div class="links">
+<a href="#home">হোম</a><a href="#news">খবর</a><a href="#players">খেলোয়াড়</a><a href="#clubs">ক্লাব</a><a href="#matches">ম্যাচ</a><a href="#clips">ভিডিও ক্লিপ</a><a href="#contact">যোগাযোগ</a>
+</div>
+</nav>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="wrap">
+<div class="kicker">FOOTBALL • PASSION • FOREVER</div>
+<h1>THE WORLD<br>OF FOOTBALL</h1>
+<p>ফুটবলের প্রতিটি মুহূর্ত, প্রতিটি গল্প এবং প্রিয় খেলোয়াড়দের নিয়ে Football World-এর সঙ্গে থাকুন।</p>
+<a class="btn" href="#news">এক্সপ্লোর করুন</a>
+</div>
+</section>
+
+<section id="news">
+<div class="wrap">
+<h2 class="section-title">সর্বশেষ ফুটবল খবর</h2>
+<div class="grid">
+<article class="card"><div class="emoji">📰</div><h3>ফুটবল নিউজ</h3><p>বিশ্ব ফুটবলের গুরুত্বপূর্ণ খবর ও আপডেট এখানে প্রকাশ করা হবে।</p></article>
+<article class="card"><div class="emoji">🏆</div><h3>টুর্নামেন্ট</h3><p>বিভিন্ন লিগ ও আন্তর্জাতিক প্রতিযোগিতার খবর এক জায়গায়।</p></article>
+<article class="card"><div class="emoji">⭐</div><h3>বিশেষ প্রতিবেদন</h3><p>ফুটবলের কিংবদন্তি, রেকর্ড ও স্মরণীয় মুহূর্তের গল্প।</p></article>
+</div>
+</div>
+</section>
+
+<section id="players">
+<div class="wrap">
+<h2 class="section-title">তারকা খেলোয়াড়</h2>
+<div class="grid">
+<article class="card"><div class="emoji">🐐</div><h3>Lionel Messi</h3><p>আর্জেন্টিনার বিশ্বকাপজয়ী তারকা।</p></article>
+<article class="card"><div class="emoji">⚡</div><h3>Cristiano Ronaldo</h3><p>পর্তুগালের গোলমেশিন ও ফুটবল কিংবদন্তি।</p></article>
+<article class="card"><div class="emoji">🌟</div><h3>Neymar Jr.</h3><p>ব্রাজিলের সৃজনশীল ও দক্ষ ফরোয়ার্ড।</p></article>
+</div>
+</div>
+</section>
+
+<section id="clubs">
+<div class="wrap">
+<h2 class="section-title">জনপ্রিয় ক্লাব</h2>
+<div class="grid">
+<article class="card"><div class="emoji">🔵🔴</div><h3>FC Barcelona</h3><p>স্পেনের ঐতিহ্যবাহী ফুটবল ক্লাব।</p></article>
+<article class="card"><div class="emoji">⚪</div><h3>Real Madrid</h3><p>ইউরোপের অন্যতম সফল ক্লাব।</p></article>
+<article class="card"><div class="emoji">🔴</div><h3>Manchester United</h3><p>ইংল্যান্ডের ঐতিহাসিক ক্লাব।</p></article>
+</div>
+</div>
+</section>
+
+<section id="clips">
+<div class="wrap">
+<h2 class="section-title">বর্তমানের সাতটি সেরা ফুটবল ক্লিপ</h2>
+<div class="grid">
+<article class="card video-card"><h3>ফুটবল ক্লিপ ১</h3><video controls playsinline preload="metadata"><source src="./1e36f6ae64c5f5ba83e465135de0997b.mp4" type="video/mp4">আপনার ব্রাউজার ভিডিও চালাতে পারছে না।</video></article>
+<article class="card video-card"><h3>ফুটবল ক্লিপ ২</h3><video controls playsinline preload="metadata"><source src="./209e04b6181060a24c50169dfe2c7613.mp4" type="video/mp4">আপনার ব্রাউজার ভিডিও চালাতে পারছে না।</video></article>
+<article class="card video-card"><h3>ফুটবল ক্লিপ ৩</h3><video controls playsinline preload="metadata"><source src="./79bf875b26eec0352791370b401663f2.mp4" type="video/mp4">আপনার ব্রাউজার ভিডিও চালাতে পারছে না।</video></article>
+<article class="card video-card"><h3>ফুটবল ক্লিপ ৪</h3><video controls playsinline preload="metadata"><source src="./b26ff0836a1d323a71edd39ccdf7a2ca.mp4" type="video/mp4">আপনার ব্রাউজার ভিডিও চালাতে পারছে না।</video></article>
+<article class="card video-card"><h3>ফুটবল ক্লিপ ৫</h3><video controls playsinline preload="metadata"><source src="./b2c8aa72d0632c75be59a70509e1b2eb.mp4" type="video/mp4">আপনার ব্রাউজার ভিডিও চালাতে পারছে না।</video></article>
+<article class="card video-card"><h3>ফুটবল ক্লিপ ৬</h3><video controls playsinline preload="metadata"><source src="./b3b34c572d5b545580cce9dd0d8157f2.mp4" type="video/mp4">আপনার ব্রাউজার ভিডিও চালাতে পারছে না।</video></article>
+<article class="card video-card"><h3>ফুটবল ক্লিপ ৭</h3><video controls playsinline preload="metadata"><source src="./c36ceb626a6b9e0472234fafb60b520a.mp4" type="video/mp4">আপনার ব্রাউজার ভিডিও চালাতে পারছে না।</video></article>
+</div>
+</div>
+</section>
+
+<section id="matches">
+<div class="wrap">
+<h2 class="section-title">ম্যাচ সেন্টার</h2>
+<div class="card"><h3>ম্যাচের সময়সূচি</h3><p>এখানে আসন্ন ম্যাচ, ফলাফল ও লাইভ আপডেট যোগ করা হবে। আপাতত এটি একটি প্রাথমিক ওয়েবসাইট—তথ্যগুলো পরে আপডেট করতে হবে।</p></div>
+</div>
+</section>
+
+<div class="banner" id="contact">
+<div class="wrap"><h2>Football Unites The World</h2><p>ফুটবল ভালোবাসুন, ফুটবলের সঙ্গে থাকুন।</p><a class="btn" href="mailto:footballworld@example.com">যোগাযোগ করুন</a></div>
+</div>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Football World. All rights reserved.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
